@@ -61,7 +61,7 @@ const createCandidateObjects = (labels) => {
 }
 
 function App() {
-  const [foods, setFoods] = useState(['拉麵', '披薩', '壽司', '炸雞'])
+  const [foods, setFoods] = useState(['福客亭', 'A華滷味', '溫州大餛飩', '七樂燒臘','歐趴雞肉','御便當','高麗元','優米自助餐','涼麵','輕時光','小熊廚房','小木屋鬆餅'])
   const [phaseCandidates, setPhaseCandidates] = useState([])
   const [inputValue, setInputValue] = useState('')
   const [gameState, setGameState] = useState(GAME_STATES.IDLE)
